@@ -1,0 +1,15 @@
+{
+  "name": "remoteapp-relay-server",
+  "version": "1.0.0",
+  "description": "Free-tier friendly WebSocket signaling and E2EE relay server for RemoteApp",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
